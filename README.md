@@ -200,10 +200,15 @@ visualize_denoising(model, test_loader)
 
 ### Model Summary
 <img width="686" height="562" alt="image" src="https://github.com/user-attachments/assets/b8e9271f-7e0f-4d81-af42-d0a0d857e65b" />
+
+
 ### Training loss
-<img width="360" height="157" alt="image" src="https://github.com/user-attachments/assets/3d6cf14d-de57-4dc6-8385-e60bc2884799" />
+<img width="360" height="157" alt="image" src="https://github.com/user-attachments/assets/3d6cf14d-de57-4dc6-8385-e60bc2884799" 
+
+    
 ## Original vs Noisy Vs Reconstructed Image
 <img width="698" height="267" alt="image" src="https://github.com/user-attachments/assets/5396579a-e953-4a69-a7c8-98db9b1ca3e1" />
+
 
 ## RESULT
 Thus, develop a convolutional autoencoder for image denoising application excuted succesfully.
